@@ -31,11 +31,14 @@ Andahuaylas 2016-06-28
 
 
 REQUERIMIENTOS FUNCIONALES:
+
 •Compatibilidad:
+
 El programa funcionara en cualquier plataforma (sistema operativo) siempre en cuando el arduino esté instalado en su pc, laptoop y tablets. 
 El arduino esta basado en el lenguaje C y soporta todas las funciones de estándar C y algunas de C++.
 
 •Uso
+
 El uso del programa es para cualquier tipo de persona que desee programar en arduino o este con ganas de hacer un proyecto con el arduino, y por lo tanto el uso es libre.
 
 •Funciones
